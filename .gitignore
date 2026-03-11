@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.out
+*.rpt
+*.egg-info/
+dist/
+build/
+.env
+logs/
+output/
+data/
+*.parquet
+.idea/
+.vscode/
